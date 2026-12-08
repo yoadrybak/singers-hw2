@@ -19,7 +19,7 @@ header {
 }
 
 h1 {
-    color: #c62828;
+    color: #ff0000;
     font-size: 2rem;
     margin-bottom: 20px;
 }
@@ -34,10 +34,10 @@ h1 {
 
 .filter-buttons button {
     background-color: #ffffff;
-    color: #333;
-    border: 1px solid #ccc;
+    color: #222;
+    border: 1px solid #ff0000;
     border-radius: 6px;
-    padding: 8px 16px;
+    padding: 8px 18px;
     font-size: 0.95rem;
     font-weight: bold;
     cursor: pointer;
@@ -45,18 +45,18 @@ h1 {
 }
 
 .filter-buttons button:hover {
-    border-color: #c62828;
-    color: #c62828;
+    background-color: #ffeaea;
+    color: #ff0000;
 }
 
 .filter-buttons button.active {
-    background-color: #c62828;
+    background-color: #ff0000;
     color: #ffffff;
-    border-color: #c62828;
+    border-color: #ff0000;
 }
 
 #results-summary {
-    color: #c62828;
+    color: #ff0000;
     font-weight: bold;
     font-size: 0.95rem;
     margin-top: 10px;

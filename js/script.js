@@ -58,8 +58,6 @@ function setActiveButton(activeButtonId) {
     }
 }
 
-
-
 function showAllSingers() {
     setActiveButton("btn-all");
     displaySingers(singers, "כל הזמרים והזמרות");
@@ -83,12 +81,12 @@ function showUnder30() {
     displaySingers(filtered, "מתחת לגיל 30");
 }
 
-function showFemaleOver30() {
-    setActiveButton("btn-female-over-30");
+function showMaleOver30() {
+    setActiveButton("btn-male-over-30");
     const filtered = singers.filter(
-        (singer) => singer.gentar === "female" && calculateAge(singer.year) > 30
+        (singer) => singer.gentar === "male" && calculateAge(singer.year) > 30
     );
-    displaySingers(filtered, "זמרות מעל גיל 30");
+    displaySingers(filtered, "זמרים מעל גיל 30");
 }
 
 function showFemaleOver28() {
@@ -104,7 +102,7 @@ document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("btn-female").addEventListener("click", showFemaleSingers);
     document.getElementById("btn-male").addEventListener("click", showMaleSingers);
     document.getElementById("btn-under-30").addEventListener("click", showUnder30);
-    document.getElementById("btn-female-over-30").addEventListener("click", showFemaleOver30);
+    document.getElementById("btn-male-over-30").addEventListener("click", showMaleOver30);
     document.getElementById("btn-female-over-28").addEventListener("click", showFemaleOver28);
 
     showAllSingers();
